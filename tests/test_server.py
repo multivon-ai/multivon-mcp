@@ -197,7 +197,7 @@ def test_runtime_dependency_bounds_exclude_incompatible_mcp_2():
 
     pyproject = (Path(__file__).resolve().parents[1] / "pyproject.toml").read_text()
     assert '"mcp[cli]>=1.29,<2"' in pyproject
-    assert '"multivon-eval>=0.18.0,<0.19"' in pyproject
+    assert '"multivon-eval>=0.18.0,<0.21"' in pyproject
     assert '"pdfhell>=0.6.2,<0.7"' in pyproject
 
 
@@ -242,7 +242,7 @@ def test_eval_compare_runs_executes_locally(tmp_path):
             },
             {
                 # Q2 regressed: pass → fail
-                "input": "Q2", "output": "wrong", "status": "failed",
+                "input": "Q2", "output": "wrong", "status": "failed_quality",
                 "passed": False, "score": 0.0, "score_std": 0.0,
                 "all_scores": [0.0], "run_pass_rate": 0.0, "is_flaky": False,
                 "runs": 1, "retry_attempts": 0, "retry_errors": [],
