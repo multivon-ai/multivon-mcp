@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Allow `multivon-eval` 0.19 and 0.20 (`>=0.18.0,<0.21`). The `<0.19` cap made
+  `multivon-mcp` impossible to install in the same environment as the current
+  `multivon-eval` release. The suite passes against 0.18.0, 0.19.0 and 0.20.0.
+- The `eval_compare_runs` test fixture used case status `failed`, which the report
+  schema packaged since `multivon-eval` 0.19 rejects; it now uses `failed_quality`.
+
 ## [0.4.0] — 2026-09-17
 
 ### Evidence decisions
