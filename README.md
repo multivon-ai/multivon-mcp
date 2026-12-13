@@ -21,15 +21,15 @@ When the agent is helping you build an LLM product, it can:
 
 No copy-paste, and no asking the agent to figure out the SDK calls from `python -c "..."` one-liners.
 
-> **Current release: 0.4.0.** Tested with MCP Python SDK 1.29.x, multivon-eval 0.18.0, and pdfhell 0.6.2. See the [changelog](CHANGELOG.md).
+> **Current release: 0.4.1.** Tested with MCP Python SDK 1.29.x, multivon-eval 0.18.0, 0.19.0 and 0.20.0, and pdfhell 0.6.2. See the [changelog](CHANGELOG.md).
 
 ## Install
 
 ```bash
-pip install "multivon-mcp==0.4.0"
+pip install "multivon-mcp==0.4.1"
 ```
 
-The next release carries this compatibility bound itself. Installation pulls
+Installation pulls
 `multivon-eval`, `pdfhell`, and the MCP SDK. The provider SDKs (`anthropic`,
 `openai`, `google-genai`) come along too — bring your own API key in env.
 
@@ -269,7 +269,7 @@ Tested runtime bounds (from `pyproject.toml`):
 - `multivon-eval >= 0.18.0, < 0.21` — the 44-evaluator engine, current report schema, and reasoning-judge fix. The test suite passes against 0.18.0, 0.19.0 and 0.20.0.
 - `pdfhell >= 0.6.2, < 0.7` — the 17-family mini-v4 registry, corrected trap renderings, and current audit-pack schema.
 
-Released 0.4.0 caps `multivon-eval` below 0.19; the wider bound above is unreleased. Upgrade with `pip install -U multivon-mcp`.
+0.4.0 capped `multivon-eval` below 0.19; 0.4.1 allows 0.19 and 0.20. Upgrade with `pip install -U multivon-mcp`.
 
 All Apache 2.0.
 

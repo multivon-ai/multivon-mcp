@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.1] — 2026-12-13
+
 ### Fixed
 
 - Allow `multivon-eval` 0.19 and 0.20 (`>=0.18.0,<0.21`). The `<0.19` cap made
@@ -98,6 +100,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Initial release: FastMCP stdio server exposing agent-callable evaluation tools from `multivon-eval` and `pdfhell`.
 - Core tools: `eval_discover`, `eval_faithfulness`, `eval_hallucination`, `eval_relevance`, `eval_answer_accuracy`, `eval_tool_call_accuracy`, `pdfhell_run`, `pdfhell_make`, `eval_audit_pack`.
 
+[0.4.1]: https://github.com/multivon-ai/multivon-mcp/compare/v0.4.0...v0.4.1
+[0.4.0]: https://github.com/multivon-ai/multivon-mcp/compare/v0.3.2...v0.4.0
+[0.3.2]: https://github.com/multivon-ai/multivon-mcp/compare/v0.3.1...v0.3.2
 [0.3.1]: https://github.com/multivon-ai/multivon-mcp/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/multivon-ai/multivon-mcp/compare/v0.2.1...v0.3.0
 [0.2.1]: https://github.com/multivon-ai/multivon-mcp/compare/v0.2.0...v0.2.1
