@@ -12,8 +12,8 @@ pip install -e . pytest
 ```
 
 Python 3.10 is the floor. Avoid syntax added after 3.10 unless it is gated.
-The package depends on `multivon-eval` and `pdfhell`; the allowed version
-ranges are in `pyproject.toml`.
+The package depends on `mcp[cli]`, `multivon-eval` and `pdfhell`; the allowed
+version ranges are in `pyproject.toml`.
 
 ## Running tests
 
@@ -50,7 +50,7 @@ This project's brand is measurement you can trust, so the repo holds itself
 to the same standard:
 
 - No claim in code, docs or tool descriptions without a test or data behind it.
-- Every reported number carries a confidence interval or an explicit n.
+- Every reported number carries its n and a confidence interval.
 - Prefer an honest `UNKNOWN` over a confident wrong answer.
 - If a measurement catches a mistake of ours, we publish the correction,
   not just the fix.
