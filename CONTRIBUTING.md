@@ -50,7 +50,7 @@ This project's brand is measurement you can trust, so the repo holds itself
 to the same standard:
 
 - No claim in code, docs or tool descriptions without a test or data behind it.
-- Every reported number carries its n and a confidence interval.
+- Every reported measurement carries its n and a confidence interval.
 - Prefer an honest `UNKNOWN` over a confident wrong answer.
 - If a measurement catches a mistake of ours, we publish the correction,
   not just the fix.
