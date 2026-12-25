@@ -265,9 +265,9 @@ and are not added to this server's pinned dependency by this example.
 
 Tested runtime bounds (from `pyproject.toml`):
 
-- `mcp[cli] >= 1.29, < 2` — official MCP Python SDK and Inspector. MCP 2.0 has a different server API and is intentionally excluded until this server migrates.
-- `multivon-eval >= 0.18.0, < 0.21` — the 44-evaluator engine, current report schema, and reasoning-judge fix. The test suite passes against 0.18.0, 0.19.0 and 0.20.0.
-- `pdfhell >= 0.6.2, < 0.7` — the 17-family mini-v4 registry, corrected trap renderings, and current audit-pack schema.
+- `mcp[cli] >= 1.29, < 2`: official MCP Python SDK and Inspector. MCP 2.0 has a different server API and is intentionally excluded until this server migrates.
+- `multivon-eval >= 0.18.0, < 0.22`: the 44-evaluator engine, current report schema, and reasoning-judge fix. The test suite passes against 0.18.0, 0.19.0, 0.20.0 and 0.21.0.
+- `pdfhell >= 0.6.2, < 0.8`: the 17-family mini-v4 registry, corrected trap renderings, and current audit-pack schema. Tested with 0.6.2 and 0.7.0.
 
 0.4.0 capped `multivon-eval` below 0.19; 0.4.1 allows 0.19 and 0.20. Upgrade with `pip install -U multivon-mcp`.
 
