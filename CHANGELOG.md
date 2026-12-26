@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- README: a "Used with" line under the header links `multivon-eval` and `eval-action`.
+
 ## [0.4.1] — 2026-12-13
 
 ### Fixed
