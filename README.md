@@ -5,7 +5,7 @@
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![Downloads](https://static.pepy.tech/badge/multivon-mcp/month)](https://pepy.tech/project/multivon-mcp)
 
-**[Docs](https://docs.multivon.ai/mcp)** · [Website](https://multivon.ai/agents) · [PyPI](https://pypi.org/project/multivon-mcp) · [multivon-eval (engine)](https://github.com/multivon-ai/multivon-eval) · [Changelog](CHANGELOG.md)
+**[Docs](https://docs.multivon.ai/mcp)** · [Website](https://multivon.ai/agents) · [PyPI](https://pypi.org/project/multivon-mcp) · [multivon-eval (engine)](https://github.com/multivon-ai/multivon-eval) · [eval-action (GitHub Action)](https://github.com/multivon-ai/eval-action) · [Changelog](CHANGELOG.md)
 
 These 23 tools cover what an autonomous eval agent needs to do its job: discover its own capabilities (`eval_discover`), normalize traces from supported sources (`eval_ingest_trace`), and run evaluators against them. `eval_discover` also lists the threshold rows shipped with multivon-eval, each with its evaluator, judge model, dataset and sample size. Only some evaluator and judge pairs have a row, and the thresholds were set on fixed labelled datasets, not on your task. We put the framework behind an MCP boundary because eval belongs in the agent's working loop, not behind a separate dashboard.
 
