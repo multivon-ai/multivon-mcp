@@ -11,7 +11,8 @@ Five evaluators chosen as the highest-value agent-callable surface:
 These map to ~5 lines of Python the agent would otherwise write itself.
 Wrapping them as MCP tools means the agent calls them by name instead
 of generating + executing scaffolding code, which is faster, more
-auditable, and matches our calibration data automatically.
+auditable, and uses the shipped pass threshold for the evaluator and judge
+when multivon-eval has a threshold row for that pair.
 """
 from __future__ import annotations
 
@@ -44,7 +45,9 @@ def register(mcp) -> None:
             context: The retrieved context the LLM was given.
             output: The LLM's answer being evaluated.
             judge_model: Provider:model for the QAG judge.
-                Default ``"anthropic:claude-haiku-4-5"`` (cheap + calibrated).
+                Default ``"anthropic:claude-haiku-4-5"`` (low cost; multivon-eval
+                ships threshold rows for it on faithfulness, hallucination
+                and relevance).
 
         Returns:
             ``{"score": 0.0-1.0, "passed": bool, "reason": str, "threshold": float}``.
