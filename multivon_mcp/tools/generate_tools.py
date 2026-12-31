@@ -4,8 +4,8 @@ Wraps :func:`multivon_eval.generate.generate_from_text` so an agent can
 turn a chunk of source text (FAQ, docs, knowledge base) into a list of
 ready-to-run :class:`EvalCase` JSONs without writing scaffolding code.
 
-The judge model is configurable but defaults to a cheap, calibrated
-default so a curious agent can fire-and-forget. This tool DOES make
+The judge model is configurable and defaults to a low-cost model, so an
+agent can call it without choosing one. This tool DOES make
 LLM judge calls — callers need a provider API key in env (e.g.
 ``ANTHROPIC_API_KEY``).
 """
