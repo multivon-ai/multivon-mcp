@@ -13,7 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   (`>=0.6.2,<0.8`). With the old caps, `multivon-mcp` held both packages
   back, so its users would not get the multivon-eval 0.21.0 corrections or
   pdfhell's token usage block. The suite passes against multivon-eval
-  0.21.0 with pdfhell 0.7.0, both built from their release PRs.
+  0.21.0 with pdfhell 0.7.0, both installed from PyPI.
 
 ## [0.4.1] — 2026-12-13
 
