@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.2] — 2027-01-01
+
 ### Changed
 
 - Allow `multivon-eval` 0.21 (`>=0.18.0,<0.22`) and `pdfhell` 0.7
@@ -14,6 +16,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   back, so its users would not get the multivon-eval 0.21.0 corrections or
   pdfhell's token usage block. The suite passes against multivon-eval
   0.21.0 with pdfhell 0.7.0, both installed from PyPI.
+
+### Fixed
+
+- The `eval_faithfulness` tool description no longer calls the default judge
+  `anthropic:claude-haiku-4-5` "calibrated". It now says what backs it:
+  multivon-eval ships pass-threshold rows for that judge on faithfulness,
+  hallucination and relevance. The `generate_tools` and `eval_tools` module
+  docstrings drop the same word.
 
 ## [0.4.1] — 2026-12-13
 
@@ -108,6 +118,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Initial release: FastMCP stdio server exposing agent-callable evaluation tools from `multivon-eval` and `pdfhell`.
 - Core tools: `eval_discover`, `eval_faithfulness`, `eval_hallucination`, `eval_relevance`, `eval_answer_accuracy`, `eval_tool_call_accuracy`, `pdfhell_run`, `pdfhell_make`, `eval_audit_pack`.
 
+[0.4.2]: https://github.com/multivon-ai/multivon-mcp/compare/v0.4.1...v0.4.2
 [0.4.1]: https://github.com/multivon-ai/multivon-mcp/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/multivon-ai/multivon-mcp/compare/v0.3.2...v0.4.0
 [0.3.2]: https://github.com/multivon-ai/multivon-mcp/compare/v0.3.1...v0.3.2
