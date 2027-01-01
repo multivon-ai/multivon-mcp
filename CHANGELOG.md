@@ -118,6 +118,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Initial release: FastMCP stdio server exposing agent-callable evaluation tools from `multivon-eval` and `pdfhell`.
 - Core tools: `eval_discover`, `eval_faithfulness`, `eval_hallucination`, `eval_relevance`, `eval_answer_accuracy`, `eval_tool_call_accuracy`, `pdfhell_run`, `pdfhell_make`, `eval_audit_pack`.
 
+[Unreleased]: https://github.com/multivon-ai/multivon-mcp/compare/v0.4.2...HEAD
 [0.4.2]: https://github.com/multivon-ai/multivon-mcp/compare/v0.4.1...v0.4.2
 [0.4.1]: https://github.com/multivon-ai/multivon-mcp/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/multivon-ai/multivon-mcp/compare/v0.3.2...v0.4.0
